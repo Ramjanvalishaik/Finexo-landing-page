@@ -1,4 +1,4 @@
-# Finexo HTML Website
+# Finexo-landing page
 
 A static, responsive marketing website template for a financial or cryptocurrency-focused company.
 
